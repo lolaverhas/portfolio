@@ -828,3 +828,4 @@ ul { list-style: none; }
 #presentation .intro__photo--solo { border-radius: 14px; }
 /* Accueil : vignettes arrondies */
 .home .card__img { border-radius: 14px; }
+.card--soon { cursor: default; }
