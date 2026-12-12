@@ -825,3 +825,4 @@ ul { list-style: none; }
 @media (max-width: 700px) {
   .contact__info { flex-direction: row; flex-wrap: nowrap; justify-content: center; align-items: baseline; gap: 20px; }
 }
+#presentation .intro__photo--solo { border-radius: 14px; }
