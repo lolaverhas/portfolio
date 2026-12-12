@@ -821,3 +821,7 @@ ul { list-style: none; }
   #presentation .intro__title { font-size: clamp(26px, 7vw, 40px); margin-bottom: 10px; }
   #presentation .intro__side { font-size: 13px; line-height: 1.45; margin: 0; }
 }
+/* Contact mobile : liens alignés en ligne */
+@media (max-width: 700px) {
+  .contact__info { flex-direction: row; flex-wrap: nowrap; justify-content: center; align-items: baseline; gap: 20px; }
+}
